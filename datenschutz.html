@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz – Einnahmen Dashboard</title>
+<style>
+  :root { --bg: #f7f7f5; --fg: #1d1f21; --muted: #5b6066; --line: #dcdcd6; --accent: #2f6f5e; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17191b; --fg: #ececea; --muted: #a3a8ad; --line: #2e3236; --accent: #7cc4ad; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 1.2em; margin: 0 0 10px; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Datenschutzerklärung</h1>
+  <p class="muted">Einnahmen Dashboard · Stand: 29. November 2026</p>
+
+  <h2>Wer die App betreibt</h2>
+  <p>Das Einnahmen Dashboard ist ein privates Werkzeug für die eigenen YouTube-Kanäle des Betreibers. Kontakt: nico.krammer95@gmail.com</p>
+
+  <h2>Welche Daten die App abruft</h2>
+  <p>Nur nach ausdrücklicher Zustimmung des Kanalinhabers über die Google-Anmeldung ruft die App folgende Daten ab:</p>
+  <ul>
+    <li>die geschätzten Tageseinnahmen des Kanals (YouTube Analytics API, Berechtigung „yt-analytics-monetary.readonly“)</li>
+    <li>Name und ID des Kanals (YouTube Data API, Berechtigung „youtube.readonly“)</li>
+  </ul>
+  <p>Die App liest nur. Sie veröffentlicht, ändert oder löscht nichts.</p>
+
+  <h2>Wo die Daten bleiben</h2>
+  <ul>
+    <li>Die Zugangsdaten der Google-Anmeldung werden ausschließlich lokal auf dem Rechner des Betreibers gespeichert.</li>
+    <li>Die abgerufenen Tagessummen werden in einem privaten Dashboard des Betreibers angezeigt.</li>
+    <li>Es gibt keine Weitergabe an Dritte, keine Werbung und keinen Verkauf von Daten.</li>
+  </ul>
+
+  <h2>Google- und YouTube-Richtlinien</h2>
+  <p>Die Nutzung und Übertragung von Informationen, die die App von Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Richtlinie zu Nutzerdaten für Google API-Dienste</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+  <p>Die App nutzt YouTube API Services. Es gelten die <a href="https://www.youtube.com/t/terms">Nutzungsbedingungen von YouTube</a> und die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+
+  <h2>Zugriff widerrufen</h2>
+  <p>Der Zugriff lässt sich jederzeit unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Danach kann die App keine Daten mehr abrufen.</p>
+
+  <footer><a href="index.html">Zur Startseite</a></footer>
+</main>
+</body>
+</html>
